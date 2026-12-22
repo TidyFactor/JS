@@ -1,5 +1,7 @@
 # Memory: architecture (Vanilla JS SPA Tree & State Model)
 
+<!-- last-verified: 2026-12-22 -->
+
 Architecture patterns for scalable framework-free single page applications.
 
 ---

@@ -1,5 +1,7 @@
 # Memory: decision-points (Contextual Decision Layer — CDL v1.0)
 
+<!-- last-verified: 2026-12-22 -->
+
 A thin arbitration protocol for resolving framework-free vanilla JavaScript SPA architecture, routing strategies, and build tooling before code emission.
 
 ---

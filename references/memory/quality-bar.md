@@ -1,5 +1,7 @@
 # Memory: quality-bar (Vanilla JS Anti-Slop & Quality Gate)
 
+<!-- last-verified: 2026-12-22 -->
+
 Enforces 100% framework-free purity (zero React/Vue/Alpine), clean DOM event cleanup, and memory leak prevention.
 
 ---
